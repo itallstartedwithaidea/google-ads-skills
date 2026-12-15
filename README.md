@@ -18,6 +18,23 @@ The new repo adds:
 
 **Go to [agent-skills](https://github.com/itallstartedwithaidea/agent-skills) →**
 
+## Install in Claude Code
+
+The original skills still install from this repo:
+
+```
+/plugin install google-ads-full --marketplace itallstartedwithaidea/google-ads-skills
+/plugin install google-ads-readonly --marketplace itallstartedwithaidea/google-ads-skills
+/plugin install google-ads-mcp-only --marketplace itallstartedwithaidea/google-ads-skills
+```
+
+For all 26 Google Ads skills, use agent-skills instead:
+
+```
+/plugin marketplace add itallstartedwithaidea/agent-skills
+/plugin install google-ads-skills@googleadsagent-skills
+```
+
 ---
 
 Built by [John Williams](https://itallstartedwithaidea.com) | Powered by [googleadsagent.ai](https://googleadsagent.ai)
