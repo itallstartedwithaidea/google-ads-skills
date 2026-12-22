@@ -18,6 +18,16 @@ The new repo adds:
 
 **Go to [agent-skills](https://github.com/itallstartedwithaidea/agent-skills) →**
 
+## Use Buddy without any setup
+
+**[Buddy by Ahmeego](https://ahmeego.com)** is our hosted Google Ads agent. Nothing to install and no API keys:
+
+- **Inside Claude, Cursor or Gemini CLI:** add the connector `https://mcp.ahmeego.com/mcp` and sign in with Google ([setup guide](https://ahmeego.com/docs/mcp/))
+- **On the web:** [ahmeego.com](https://ahmeego.com)
+- **On your phone:** [iPhone and Android](https://ahmeego.com/apps/)
+
+Buddy reads Google Ads, Analytics and Search Console, and shows you every change before it is made.
+
 ## Install in Claude Code
 
 The original skills still install from this repo:
@@ -37,4 +47,4 @@ For all 26 Google Ads skills, use agent-skills instead:
 
 ---
 
-Built by [John Williams](https://itallstartedwithaidea.com) | Powered by [googleadsagent.ai](https://googleadsagent.ai)
+Built by [John Williams](https://itallstartedwithaidea.com) | Powered by [ahmeego.com](https://ahmeego.com)
